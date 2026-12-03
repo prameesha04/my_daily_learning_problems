@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -21,4 +22,21 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
