@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -67,4 +68,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Binary Search
+|  |
+| ------- |
+| [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
