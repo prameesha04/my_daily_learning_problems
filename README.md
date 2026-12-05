@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0076-minimum-window-substring) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -88,4 +89,12 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
