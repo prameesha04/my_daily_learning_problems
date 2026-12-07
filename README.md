@@ -22,6 +22,7 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0076-minimum-window-substring) |
+| [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
+| [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -94,10 +96,12 @@
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
