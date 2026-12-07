@@ -24,6 +24,7 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0076-minimum-window-substring) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -99,6 +100,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
