@@ -19,11 +19,6 @@ public:
                 t1.push(t[i]);
             }
         }
-        while(!s1.empty()&&!t1.empty()&&s1.top()==t1.top()){
-            s1.pop();
-            t1.pop();
-        }
-        if(s1.empty()&&t1.empty()) return true;
-        return false;
+        return s1==t1;
     }
 };
