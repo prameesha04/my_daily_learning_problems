@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
@@ -96,11 +97,13 @@
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
