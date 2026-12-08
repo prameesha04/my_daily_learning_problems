@@ -8,16 +8,15 @@ public:
     
     void push(int value) {
         if(st.empty()&& mini.empty()) {
-            st.push(value);
+           
             mini.push(value);
         }
         else if(value<=mini.top()){
             mini.push(value);
-            st.push(value);
+           
         }
-        else{
+ 
             st.push(value);
-        }
         
     }
     
