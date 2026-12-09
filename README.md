@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -19,6 +20,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0146-lru-cache) |
+| [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -103,6 +105,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -135,4 +138,8 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
