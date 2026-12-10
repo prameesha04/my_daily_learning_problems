@@ -10,6 +10,7 @@
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
+| [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
@@ -24,6 +25,7 @@
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0146-lru-cache) |
 | [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
+| [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
@@ -123,6 +125,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
+| [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
