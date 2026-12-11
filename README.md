@@ -40,6 +40,7 @@
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
