@@ -13,6 +13,7 @@
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -54,6 +55,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -155,6 +157,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -171,4 +174,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0901-online-stock-span) |
+## Sorting
+|  |
+| ------- |
+| [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 <!---LeetCode Topics End-->
