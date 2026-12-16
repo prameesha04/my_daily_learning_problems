@@ -6,6 +6,7 @@
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
@@ -112,6 +113,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
+| [0283-move-zeroes](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3983-subsequence-after-one-replacement) |
