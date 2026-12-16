@@ -17,6 +17,7 @@
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
@@ -161,6 +162,7 @@
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
