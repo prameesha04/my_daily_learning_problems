@@ -16,6 +16,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -164,6 +165,7 @@
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -196,4 +198,12 @@
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
