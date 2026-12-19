@@ -12,6 +12,7 @@
 | [0682-baseball-game](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
@@ -44,6 +45,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -116,6 +118,7 @@
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
