@@ -24,6 +24,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
@@ -211,4 +212,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
