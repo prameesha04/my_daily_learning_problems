@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
@@ -93,10 +94,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Graph Theory
 |  |
@@ -216,4 +219,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
