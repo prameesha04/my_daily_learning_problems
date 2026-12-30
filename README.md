@@ -26,6 +26,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -177,6 +178,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0070-climbing-stairs) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -236,4 +238,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
