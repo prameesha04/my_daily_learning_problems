@@ -13,6 +13,7 @@
 | [0739-daily-temperatures](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
@@ -39,6 +40,7 @@
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0146-lru-cache) |
 | [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3842-toggle-light-bulbs) |
@@ -52,6 +54,7 @@
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
@@ -242,4 +245,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0070-climbing-stairs) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
