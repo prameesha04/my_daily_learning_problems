@@ -126,6 +126,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0875-koko-eating-bananas) |
 ## Two Pointers
 |  |
@@ -250,4 +251,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
