@@ -18,6 +18,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -30,6 +31,7 @@
 | [0070-climbing-stairs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0672-bulb-switcher-ii) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
@@ -68,6 +70,7 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0239-sliding-window-maximum) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Queue
 |  |
 | ------- |
@@ -260,4 +263,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0278-first-bad-version) |
+## Enumeration
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3411-maximum-subarray-with-equal-products) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
