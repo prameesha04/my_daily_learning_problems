@@ -43,6 +43,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -58,6 +59,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3983-subsequence-after-one-replacement) |
@@ -195,6 +197,7 @@
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
 |  |
@@ -216,6 +219,7 @@
 |  |
 | ------- |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
@@ -251,6 +255,7 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Interactive
 |  |
 | ------- |
