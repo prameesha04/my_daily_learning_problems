@@ -42,6 +42,7 @@
 | [0141-linked-list-cycle](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0146-lru-cache) |
 | [0496-next-greater-element-i](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0496-next-greater-element-i) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2301-match-substring-after-replacement) |
@@ -55,6 +56,7 @@
 | [0844-backspace-string-compare](https://github.com/prameesha04/my_daily_learning_problems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prameesha04/my_daily_learning_problems/tree/master/2053-kth-distinct-string-in-an-array) |
